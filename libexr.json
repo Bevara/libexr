@@ -1,0 +1,36 @@
+{
+    "name": "libexr",
+    "version": "1.0.0",
+    "description": "OpenEXR decoder",
+    "filters": [
+        "exrdec"
+    ],
+    "help": "This filter decodes OpenEXR high dynamic range images using OpenEXRCore, shown as an image viewer does at exposure 0: linear values clamped to [0, 1] and encoded with the sRGB curve.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/libexr",
+    "filter_source": {
+        "exrdec": "dec_exr.c"
+    },
+    "extension": {
+        "exr": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "OpenEXR, BSD-licensed reference implementation published by ILM and the Academy Software Foundation",
+        "checked": "2026-12-14"
+    }
+}
