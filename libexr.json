@@ -10,6 +10,10 @@
         "image"
     ],
     "sources": "https://github.com/Bevara/libexr",
+    "projects": [
+        "gpac",
+        "openexr"
+    ],
     "filter_source": {
         "exrdec": "dec_exr.c"
     },
